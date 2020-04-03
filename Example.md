@@ -1,6 +1,19 @@
 # 使用示例
 **支持自动补全命令**
 
+
+常用命令示例
+--------
+
+| 说明 | 运行命令  |
+|---|---|
+|打开回收站|explorer.exe ::{645FF040-5081-101B-9F08-00AA002F954E}|
+|打开当前用户的临时目录|%temp%|
+|打开Win10应用程序目录|shell:AppsFolder|
+|打开电脑控制面板|control.exe|
+|打开IDEA项目|"idea.exe的文件路径" "你的idea项目根目录"|
+|打开Chrome扩展程序|"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "chrome-extension://ffmkiejjmecolpfloofpjologoblkegm/elasticsearch-head/index.html"|
+
 一键启动应用程序
 --------
 1. 输入：n  
